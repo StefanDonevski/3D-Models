@@ -1,0 +1,4 @@
+edit mode = Tab
+dodavanje presec = CTRL + R
+zaoblikuvanje = CTRL + B
+probosional editing = O
